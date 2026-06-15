@@ -1,0 +1,6 @@
+{
+  "name": "Brain Fog Recovery Timer",
+  "description": "Scientific 15-minute cognitive and physical recovery timer tailored specifically for MBA and executive students after high-load study sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
